@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi POS Kasir & Stok",
+  "description": "Aplikasi Point of Sale (POS) modern dengan manajemen produk, formula resep bahan baku otomatis, laporan stok, dan grafik analitik keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
